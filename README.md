@@ -156,14 +156,6 @@ jupyter notebook
 - The analysis is descriptive. It shows differences in the observed data but does not establish intent, causality, or a reason for those differences.
 - Some movies have small vote counts. Results for those titles may be unstable.
 
-## Suggested future improvements
-
-- Add explicit validation for missing values, duplicate titles, year extraction, and merge size.
-- Export all presentation-ready plots into the `reports/figures/` directory.
-- Add a short data dictionary and document any renamed source files.
-- Pin package versions after confirming the environment used to run the notebook.
-- Add a short executive-summary section and direct links to the report and key charts.
-
 ---
 
 **Author:** @harshkrsaw  
