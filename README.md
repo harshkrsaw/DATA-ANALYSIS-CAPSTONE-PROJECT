@@ -1,6 +1,7 @@
 # 🎬 Fandango Movies Rating Analysis
 
 **Do you think movie sites that also sell tickets always show genuine ratings? 🤔**
+
 That's a question I recently explored through my first Data Analysis project: Fandango Movies Rating Analysis.
 An exploratory data analysis project examining whether Fandango's movie-page star displays aligned with its underlying average user ratings, and how those scores compared with Rotten Tomatoes, Metacritic, and IMDb in a historical 2015 dataset.
 
