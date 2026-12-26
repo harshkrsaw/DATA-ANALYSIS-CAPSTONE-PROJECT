@@ -1,10 +1,14 @@
 # 🎬 Fandango Movies Rating Analysis
 
+**Do you think movie sites that also sell tickets always show genuine ratings? 🤔**
+That's a question I recently explored through my first Data Analysis project: Fandango Movies Rating Analysis.
 An exploratory data analysis project examining whether Fandango's movie-page star displays aligned with its underlying average user ratings, and how those scores compared with Rotten Tomatoes, Metacritic, and IMDb in a historical 2015 dataset.
 
 > **Project report:** [Read the full findings report (PDF)](reports/Fandango_Movies_Rating_Analysis_Report.pdf)
 
 ## Overview
+
+Fandango is a US-based movie ticketing platform that also displays movie ratings. I wanted to investigate whether the ratings shown on its website accurately reflected the underlying user ratings.
 
 When a platform both displays movie ratings and sells movie tickets, it is reasonable to ask how closely its displayed scores reflect the ratings submitted by users. This project explores that question using a FiveThirtyEight dataset collected in 2015.
 
